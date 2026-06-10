@@ -10,4 +10,6 @@ git remote add origin <https link of the github repo>
 generate the token <profile settings -devepoler settings -persnal acces token -class -name -generate>
 update the url with token git remote set-url origin https://<token>@github.com/username/repository.git
  git remote -v (to view the remote repo configured with local repo)
- git push origin master (for the push of the repo)
+ git push origin master (for the push of the repo) 
+
+till now we are sending to local
