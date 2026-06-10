@@ -1,0 +1,6 @@
+git init   (to create empty repo)
+git status  (To check the status of the file)
+git rm --cashed (To bring back file from stage to untracked)
+git commit -m (type message)  (To transfer file from stage to track)
+git restore (To restore deleted file)
+git add (file name)  (To transfer file from untracked to stage)
